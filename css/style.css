@@ -108,7 +108,7 @@ a { color: var(--accent); }
 }
 .composer { display: flex; gap: 8px; position: sticky; bottom: 0; background: var(--bg); padding: 8px 0; }
 .composer input {
-  flex: 1; min-height: 56px; font: inherit; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 14px;
+  flex: 1; min-width: 0; min-height: 56px; font: inherit; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 14px;
 }
 .composer button { width: auto; margin: 0; padding: 0 16px; white-space: nowrap; flex-shrink: 0; }
 .heard { color: var(--quiet); font-size: 0.85em; }
